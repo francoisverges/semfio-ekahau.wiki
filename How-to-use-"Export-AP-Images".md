@@ -1,3 +1,5 @@
+_Friendly note: Use this script at your own risk. We will not be responsible for any lost data. We will recommend you to create a copy of your Ekahau project file before running the script against it._
+
 ## Script Description
 The script extract all images part of the AP notes of an Ekahau Project file. It also renamed the picture file name using the name of the AP. 
 
@@ -22,6 +24,15 @@ Example of the output:
     * AP22-2.png
     * AP23-1.png
     * AP23-2.png
+
+_Note: This script will work if you have multiple pictures within one note or multiple image notes attached to an AP._
+
+## Support
+This script has been tested for the following versions of Ekahau:
+* Ekahau v10.0
+* Ekahau v10.1
+* Ekahau V10.2
+
 
 ## Download From macOS Terminal
 Here is how to install the script to use it on your own machine:
