@@ -1,4 +1,5 @@
-## 
+## Script Description
+
 
 ## Download From macOS Terminal
 Here is how to install the script to use it on your own machine:
