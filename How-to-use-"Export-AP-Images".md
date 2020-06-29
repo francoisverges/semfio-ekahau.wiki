@@ -1,5 +1,5 @@
 ## Script Description
-The script extract the images part of the AP notes of an Ekahau Project file. It also renamed the picture file name using the name of the AP. 
+The script extract all images part of the AP notes of an Ekahau Project file. It also renamed the picture file name using the name of the AP. 
 
 The script will create a new directory called "AP-Images" where you execute the script. It organizes the pictures by floors. If multiple floors are available in the Ekahau project file, it will create 1 sub-directory per floor.
 
