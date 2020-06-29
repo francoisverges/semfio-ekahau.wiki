@@ -6,10 +6,10 @@ It organizes the pictures by floors. If multiple floors are available in the Eka
 If multiple images are available under 1 AP object, the script will extract all these pictures, incrementing the name of the output image.
 
 Example of the output:
-> AP-Images
-|-> Floor 0
-AP01.png
-AP02.png
+AP-Images
+  |-> Floor 0
+    AP01.png
+    AP02.png
 AP03.png
 |-> Floor 1
 AP11.png
