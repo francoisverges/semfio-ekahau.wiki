@@ -38,3 +38,4 @@ In order to run the script, all you have to do is the following:
 ```python extract-AP-images.py ekahau_project.esx```
 
 ![Usage](https://www.cleartosend.net/wp-content/uploads/2020/06/ezgif.com-video-to-gif-3.gif)
+![Output](https://www.cleartosend.net/wp-content/uploads/2020/06/ezgif.com-video-to-gif-4.gif)
