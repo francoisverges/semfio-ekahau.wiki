@@ -1,4 +1,27 @@
 ## Script Description
+The script extract the images part of the AP notes of an Ekahau Project file. It also renamed the picture file name using the name of the AP
+
+It organizes the pictures by floors. If multiple floors are available in the Ekahau project file, it will create 1 sub-directory per floor.
+
+If multiple images are available under 1 AP object, the script will extract all these pictures, incrementing the name of the output image.
+
+Example of the output:
+AP-Images
+> |-> Floor 0
+> > AP01.png
+> > AP02.png
+> > AP03.png
+> |-> Floor 1
+> > AP11.png
+> > AP12.png
+> > AP13.png
+> |-> Floor 2
+> > AP21-1.png
+> > AP21-2.png
+> > AP12-1.png
+> > AP12-2.png
+> > AP13-1.png
+> > AP13-2.png
 
 
 ## Download From macOS Terminal
@@ -13,5 +36,5 @@ Then you can navigate to the script directory:
 You will need to run the script against an Ekahau project file (.esx project file).
 
 In order to run the script, all you have to do is the following:
-`python extract-AP-images.py ekahau_project.esx`
+```python extract-AP-images.py ekahau_project.esx```
 
