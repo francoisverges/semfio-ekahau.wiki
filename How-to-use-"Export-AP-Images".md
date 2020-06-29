@@ -7,10 +7,10 @@ If multiple images are available under 1 AP object, the script will extract all 
 
 Example of the output:
 AP-Images
-  |-> Floor 0
-    AP01.png
-    AP02.png
-AP03.png
+&nbsp;|-> Floor 0
+&nbsp;&nbsp;AP01.png
+&nbsp;&nbsp;AP02.png
+&nbsp;&nbsp;AP03.png
 |-> Floor 1
 AP11.png
 AP12.png
