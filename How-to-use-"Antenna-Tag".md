@@ -12,19 +12,6 @@ antenna-name would be set to the model of antenna (for external antenna only)
 
 This script will only works if you create the tags within your project before running the script. The easier to do this is to create the three tags on an AP that has external antennas. The three tags to create are: "antenna-name", "antenna-type", and "antenna-vendor".
 
-![Usage](https://www.cleartosend.net/wp-content/uploads/2020/07/Screen-Shot-2020-07-28-at-9.36.42-AM.png)
-
-
-## Results
-Here is what it will look like in Ekahau before running the script:
-![Before](https://www.cleartosend.net/wp-content/uploads/2020/07/Screen-Shot-2020-07-28-at-9.32.58-AM.png)
-
-Here is what it will look like in Ekahau after running the script:
-![After](https://www.cleartosend.net/wp-content/uploads/2020/07/Screen-Shot-2020-07-28-at-9.11.20-AM.png)
-![AP List View](https://www.cleartosend.net/wp-content/uploads/2020/07/Screen-Shot-2020-07-28-at-9.32.20-AM.png)
-![AP Internal](https://www.cleartosend.net/wp-content/uploads/2020/07/Screen-Shot-2020-07-28-at-9.32.37-AM.png)
-
-
 ## Support
 This script has been tested for the following versions of Ekahau:
 * Ekahau V10.2+
@@ -44,3 +31,14 @@ You will need to run the script against an Ekahau project file (.esx project fil
 In order to run the script, all you have to do is the following:
 ```python tag-antenna.py ekahau_project.esx```
 
+![Usage](https://www.cleartosend.net/wp-content/uploads/2020/07/Screen-Shot-2020-07-28-at-9.36.42-AM.png)
+
+
+## Results
+Here is what it will look like in Ekahau before running the script:
+![Before](https://www.cleartosend.net/wp-content/uploads/2020/07/Screen-Shot-2020-07-28-at-9.32.58-AM.png)
+
+Here is what it will look like in Ekahau after running the script:
+![After](https://www.cleartosend.net/wp-content/uploads/2020/07/Screen-Shot-2020-07-28-at-9.11.20-AM.png)
+![AP List View](https://www.cleartosend.net/wp-content/uploads/2020/07/Screen-Shot-2020-07-28-at-9.32.20-AM.png)
+![AP Internal](https://www.cleartosend.net/wp-content/uploads/2020/07/Screen-Shot-2020-07-28-at-9.32.37-AM.png)
