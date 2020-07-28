@@ -29,9 +29,9 @@ In order to run the script, all you have to do is the following:
 
 
 ## Results
-Here is what it will look like in Ekahau before running the script:
+Here is what it will look like in Ekahau before running the script. As you can see the name of the antenna selected is not reflected in the name of the AP model.
 ![Before](https://www.cleartosend.net/wp-content/uploads/2020/07/Screen-Shot-2020-07-28-at-10.39.34-AM.png)
-As you can see the name of the antenna selected is not reflected in the name of the AP model.
+
 
 Here is what it will look like in Ekahau after running the script:
 ![After](https://www.cleartosend.net/wp-content/uploads/2020/07/Screen-Shot-2020-07-28-at-10.38.29-AM.png)
